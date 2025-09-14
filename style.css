@@ -1,0 +1,48 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: "Satisfy", cursive; 
+}
+.navbar{
+    background-color: rgba(61, 39, 39, 0.267);
+}
+
+#home{
+    background-image: url(./assests/bg.jpg);
+    height: 100vh;
+    background-attachment: fixed;
+    background-size: cover;
+}
+
+#head1{
+    font-size: 90px;
+    color: beige;
+    padding: 50px;
+    padding-top: 80px;
+}
+#abt{
+    color: rgb(165, 85, 42);
+}
+.card-title{
+    color: rgb(165, 85, 42);
+}
+.card-img-top{
+    height: 200px;
+}
+.card:hover{
+    box-shadow: 2px 3px 4px;
+}
+#bgpart{
+    background-image: url(./assests/bgpart.jpg);
+    height: 100vh;
+    background-attachment: fixed;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: beige;
+}
+.ftr{
+    background-color: rgb(165, 85, 42);;
+}
